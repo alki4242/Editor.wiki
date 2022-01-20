@@ -1,0 +1,1 @@
+Merhabalar, bu bir metin düzenleyicisidir. Şuan geliştirilmekte. Bu program ile belirli formatta ki dosyaları açabilir ve onları görüntülerken kendi zevkinize göre ayarlayabilirsiniz
